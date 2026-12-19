@@ -82,6 +82,7 @@ A curated list of modding and development resources for PSP.
 - [PSP Development — Wikibooks](https://en.wikibooks.org/wiki/PSP_Development) - Wiki on PSP development.
 - [PSP Programming Languages Overview](https://psp-archive.github.io/apps/PSP_programming_languages.html) - Overview of the language options available to PSP programmers.
 - [PSPLINK](https://github.com/pspdev/psplinkusb/) – Start and debug homebrew through USB.
+- [PSPRecomp-Research](https://github.com/SaintlySinnerA1/PSPRecomp-Research) - Native PC ports of PSP games by static recompilation (Coded Arms, Monster Hunter Freedom Unite), with a porting playbook.
 
 ## Resources
 
