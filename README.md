@@ -82,6 +82,8 @@ A curated list of modding and development resources for PSP.
 - [PSP Development — Wikibooks](https://en.wikibooks.org/wiki/PSP_Development) - Wiki on PSP development.
 - [PSP Programming Languages Overview](https://psp-archive.github.io/apps/PSP_programming_languages.html) - Overview of the language options available to PSP programmers.
 - [PSPLINK](https://github.com/pspdev/psplinkusb/) – Start and debug homebrew through USB.
+- [PocketJS](https://github.com/pocket-nexus/pocketjs) - Native UI runtime with SolidJS, for writing PSP apps in JavaScript.
+- [pocketjs-net](https://github.com/wielorzeczownik/pocketjs-net) - HTTPS for PocketJS apps over Wi-Fi, with no relay or plugin.
 
 ## Resources
 
